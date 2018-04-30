@@ -4,4 +4,5 @@ Welcome to the instaclone-server wiki!
 
 ### Posts
 Create new post : [POST] /api/post
+[a relative link](new_post.md)
 
